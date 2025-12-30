@@ -1,0 +1,10 @@
+export const GRAVITY = 0.45;
+export const BOUNCE_ELASTICITY = 0.75;
+export const FRICTION = 0.99;
+export const BALL_RADIUS = 16; // 13'ten ~%25 artışla 16'ya çıkarıldı
+export const POWER_MULTIPLIER = 0.12;
+export const RIM_THICKNESS = 5; // 4'ten 5'e çıkarıldı
+export const BACKBOARD_COLOR = '#ffffff';
+export const RIM_COLOR = '#ef4444'; 
+export const NET_COLOR = 'rgba(255, 255, 255, 0.6)';
+export const BALL_COLOR = '#f97316';

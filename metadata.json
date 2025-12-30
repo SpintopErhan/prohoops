@@ -1,0 +1,5 @@
+{
+  "name": "Pro Hoops",
+  "description": "A physics-based basketball shooting game featuring trajectory prediction, realistic bouncing, and an AI-powered game coach.",
+  "requestFramePermissions": []
+}
